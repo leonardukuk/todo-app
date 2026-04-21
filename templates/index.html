@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container">
+    <div class="stats-card">
+        <p>Progress</p>
+        <div class="progress-bar"><div id="progress-fill" style="width: 0%"></div></div>
+    </div>
+
+    <form id="task-form" class="task-form">
+        <input type="text" id="title" placeholder="Task Title" required>
+        <select id="category"><option>Personal</option><option>School</option><option>Work</option></select>
+        <select id="priority"><option>Low</option><option>Medium</option><option>High</option></select>
+        <input type="date" id="due_date" required>
+        <button type="submit">Add Task</button>
+    </form>
+
+    <div class="filters">
+        <button onclick="filterTasks('all')">All</button>
+        <button onclick="filterTasks('pending')">Pending</button>
+        <button onclick="filterTasks('completed')">Completed</button>
+    </div>
+
+    <div id="task-list" class="task-grid"></div>
+</div>
+{% endblock %}

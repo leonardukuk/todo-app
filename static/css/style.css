@@ -1,0 +1,22 @@
+:root {
+    --bg: #0f172a; --card: #1e293b; --text: #f8fafc;
+    --blue: #3b82f6; --purple: #8b5cf6; --red: #ef4444; --green: #22c55e;
+}
+
+body { background-color: var(--bg); color: var(--text); font-family: 'Segoe UI', sans-serif; margin: 0; }
+.container { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+
+/* Task Cards */
+.task-grid { display: grid; gap: 1rem; margin-top: 2rem; }
+.task-card { background: var(--card); padding: 1.5rem; border-radius: 12px; display: flex; justify-content: space-between; transition: 0.3s; }
+.task-card:hover { transform: translateY(-5px); border: 1px solid var(--blue); }
+
+/* Buttons & Inputs */
+input, select, button { padding: 0.8rem; border-radius: 8px; border: none; background: var(--card); color: white; }
+.task-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+button { cursor: pointer; background: var(--blue); transition: 0.3s; }
+button:hover { filter: brightness(1.2); }
+
+/* Progress Bar */
+.progress-bar { height: 10px; background: #334155; border-radius: 5px; overflow: hidden; }
+#progress-fill { height: 100%; background: var(--green); transition: width 0.5s; }
